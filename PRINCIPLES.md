@@ -31,3 +31,8 @@ A restored record tells us something important about the software. Ask the perso
 ## 7. Let the evidence change the argument
 
 Report when a concern remains unproven, a mitigation works or technology improves an outcome. Apply the same evidentiary standard to claims that support your position and claims that complicate it. [Apple Card](documented-cases/finance/apple-card.md) · [MASAI](documented-cases/healthcare/masai.md)
+
+
+## 8. Speaking is not authorizing
+
+A person can use voice to explore, steer and revise work without making every utterance permission to execute. Separate unfinished speech from a completed authorization. For consequential actions, show the interpreted target and scope, require deliberate approval and enforce the boundary outside the model. Make the review accessible to people who rely on voice. [When the microphone becomes an execution channel](research/when-the-microphone-becomes-an-execution-channel.md)
