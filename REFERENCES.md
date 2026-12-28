@@ -47,3 +47,13 @@ Sources reviewed through 28 December 2026. Links lead to third-party publication
 ## Suggested citation
 
 DannyBaanks (2026). *Trust Without Assumed Infallibility. Who can put things right after an automated decision?* Independent working paper, version 1.1. [Project repository](https://github.com/DannyBaanks/stop-using-ai-irresponsibly). When citing a particular revision, include the commit identifier. See [license and attribution](LICENSE).
+
+
+## Voice interfaces and delegated action
+
+[When the microphone becomes an execution channel](research/when-the-microphone-becomes-an-execution-channel.md) examines the distinction between speaking, steering and authorizing. The note separates product documentation, a circulated livestream clip whose outcome is unconfirmed, and a study of prompt-based programming that does not test infrastructure safety.
+
+- OpenAI, [Introducing Skydive](https://openai.com/index/meet-skydive/) and [Using Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows). Product descriptions and documentation of interaction behavior. These sources establish documented product behavior, not the safety or failure rate of every workflow.
+- Loka Tech, [Do the Git Thing](https://techblog.loka.com/do-the-git-thing/). Secondary reconstruction of the xQc livestream episode and prior concerns. The circulated clip appears edited; the claimed restart is not confirmed by the available account. Treat this as an illustrative threat model, not a verified successful incident.
+- Net Influencer, [xQc Vibe Codes Live as AI Companies Join Stream](https://www.netinfluencer.com/xqc-vibe-coding-live-show-ai-companies-join-stream/). Secondary reporting on public reactions and industry participation. Do not use it to attribute a specific engineering endorsement unless the original statement is independently verified.
+- [Say What? Examining Text and Voice Input Modalities for Prompt-Based Programming](https://arxiv.org/abs/2607.05808). Study of 919 students. Its tasks concern introductory prompt-based programming, not computer control, production infrastructure or security. The findings support investigating transcript review, not a general claim that voice is unsafe.
