@@ -2,7 +2,7 @@
 
 ## Who can put things right after an automated decision?
 
-**DannyBaanks** · Independent working paper · 28 December 2026 · Version 1.0
+**DannyBaanks** · Independent working paper · 28 December 2026 · Version 1.1
 
 [Evidence register](documented-cases/README.md) · [Method](research/methodology.md) · [References](REFERENCES.md) · [Personal position](MANIFESTO.md) · [Reuse](LICENSE)
 
@@ -109,6 +109,14 @@ Then ask the person named in the sentence to demonstrate what they could do. Inc
 This extends the emphasis on feedback, appeals and recovery in [NIST’s AI Risk Management Framework Playbook, MANAGE 4.1](https://airc.nist.gov/airmf-resources/playbook/manage/). Our [accountability proposal](research/accountability.md) assigns responsibilities across those who build, deploy, operate and enforce decisions. [Practical safeguards](safeguards/human-authorization.md) translate it into exercises.
 
 The project’s [Individual Existential Right](research/individual-existential-right.md), or *Derecho Existencial Individual*, supplies a philosophical reason to consider people outside the workflow. It is an ethical proposal. It carries no claim to recognition as a legal right.
+
+### 6.1 Who does the safeguard protect?
+
+A safeguard is itself a decision that can affect a person outside the room. I would ask the same question of a provider limiting a tool and a manager using one. Who bears the cost if your judgment is wrong?
+
+In December 2026, [Anthropic described restrictions on assistance with language model pretraining](https://www.anthropic.com/news/expanding-safeguards-ai-research) that its internal research models do not share. It also [reported a fourteen-day pilot](https://www.anthropic.com/news/piloting-a-speed-limit) that temporarily limited certain uses of one new internal model. Staff could continue the work with other models. We can verify a difference in rules. The available measurements do not establish how much either side’s research slowed.
+
+The [policy comparison](research/who-does-the-safeguard-protect.md) asks when protection risks becoming harmful paternalism and whether a provider could gain a competitive advantage even with a genuine safety purpose. It examines both possibilities as hypotheses, separately from the case series. I would ask an independent reviewer to compare teams doing similar work under comparable controls. If the decision changes when the employer changes, which risk explains the difference?
 
 ## 7. What could change this conclusion?
 

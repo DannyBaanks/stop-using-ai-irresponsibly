@@ -27,6 +27,7 @@ The [paper](PAPER.md) follows that question through **nine documented responses 
 | What happened and what changed | [Case register and primary sources](documented-cases/README.md) · [Research method](research/methodology.md) · [Annotated sources](REFERENCES.md) |
 | How far a decision can travel | [A corrected grade and a university place](documented-cases/education/england.md) · [Following a consequence](research/consequence-propagation.md) |
 | Who can put things right | [Responsibility across the workflow](research/accountability.md) · [Trust and its limits](research/trust-without-assumed-infallibility.md) |
+| Who gets to set the limits on research | [Anthropic’s public restrictions, its internal pilot and the case for independent review](research/who-does-the-safeguard-protect.md) |
 | What to ask during a demonstration | [Approval](safeguards/human-authorization.md) · [Permissions](safeguards/permission-boundaries.md) · [Delegation](safeguards/delegation.md) · [Recovery](safeguards/reversibility.md) |
 | What you can do today | [People affected](resources/for-users.md) · [Developers](resources/for-developers.md) · [Organizations](resources/for-organizations.md) |
 

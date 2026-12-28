@@ -34,6 +34,16 @@ Sources reviewed through 28 December 2026. Links lead to third-party publication
 - [Anthropic, How we built our multi-agent research system](https://www.anthropic.com/research/multi-agent-research-system). A team’s account of defining assignments for delegated work.
 - US Equal Employment Opportunity Commission. [2022 complaint announcement](https://www.eeoc.gov/newsroom/eeoc-sues-itutorgroup-age-discrimination) and [2023 settlement announcement](https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit). Used to explain an exclusion in the method. Neither contributes a case to the register.
 
+## Policy comparison added in version 1.1
+
+[Who does the safeguard protect?](research/who-does-the-safeguard-protect.md) examines a separate policy question. The original response register and its denominators are unchanged.
+
+- Anthropic, [18 December 2026, rationale and internal exceptions](https://www.anthropic.com/news/expanding-safeguards-ai-research), [21 December launch, section on LLM pretraining](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) and [system card](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf). The launch description distinguishes the two public models. [Claude Help Center](https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-models) documents the user experience and feedback route.
+- Anthropic, [internal Model 8 policy, redacted 16 December text, p. 2](https://assets.claude.com/cc7421e93110db606b0674a071fc50a947456496.pdf) and [21 December pilot results and footnotes](https://www.anthropic.com/news/piloting-a-speed-limit). Read the rule and subsequent changes together. The efficacy estimates are the provider’s own.
+- [Anthropic’s proposal for independent evaluation](https://www.anthropic.com/news/policy-principles-embedded-evaluators) and [METR’s 22 December assessment, scope and model coverage](https://metr.org/blog/2026-12-22-anthropic-control-assessment/). Institutional context only. METR did not evaluate the comparison drawn here.
+- [Stanford Encyclopedia of Philosophy, Paternalism, section 2](https://plato.stanford.edu/entries/paternalism/). Conceptual definition and mixed motives.
+- [UK Competition and Markets Authority, AI Foundation Models technical update, paragraph 4.1 and figure 31](https://assets.publishing.service.gov.uk/media/661e5a4c7469198185bd3d62/AI_Foundation_Models_technical_update_report.pdf). Principles for evaluating access and choice, published in 2024.
+
 ## Suggested citation
 
-DannyBaanks (2026). *Trust Without Assumed Infallibility. Who can put things right after an automated decision?* Independent working paper, version 1.0. [Project repository](https://github.com/DannyBaanks/stop-using-ai-irresponsibly). When citing a particular revision, include the commit identifier. See [license and attribution](LICENSE).
+DannyBaanks (2026). *Trust Without Assumed Infallibility. Who can put things right after an automated decision?* Independent working paper, version 1.1. [Project repository](https://github.com/DannyBaanks/stop-using-ai-irresponsibly). When citing a particular revision, include the commit identifier. See [license and attribution](LICENSE).
