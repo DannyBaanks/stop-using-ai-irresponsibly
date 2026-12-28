@@ -28,6 +28,7 @@ The [paper](PAPER.md) follows that question through **nine documented responses 
 | How far a decision can travel | [A corrected grade and a university place](documented-cases/education/england.md) · [Following a consequence](research/consequence-propagation.md) |
 | Who can put things right | [Responsibility across the workflow](research/accountability.md) · [Trust and its limits](research/trust-without-assumed-infallibility.md) |
 | Who gets to set the limits on research | [Anthropic’s public restrictions, its internal pilot and the case for independent review](research/who-does-the-safeguard-protect.md) |
+| When voice becomes an execution channel | [Voice interfaces, delegated action and the right to correct oneself](research/when-the-microphone-becomes-an-execution-channel.md) |
 | What to ask during a demonstration | [Approval](safeguards/human-authorization.md) · [Permissions](safeguards/permission-boundaries.md) · [Delegation](safeguards/delegation.md) · [Recovery](safeguards/reversibility.md) |
 | What you can do today | [People affected](resources/for-users.md) · [Developers](resources/for-developers.md) · [Organizations](resources/for-organizations.md) |
 
