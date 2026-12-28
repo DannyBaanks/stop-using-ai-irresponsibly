@@ -4,6 +4,14 @@
 >
 > *Who gave you permission to decide for the people who will live with the consequences?*
 
+> No pretendo tener la última palabra. Tampoco considero que me corresponda la primera. Aspiro a que cualquiera pueda cuestionar mis conclusiones desde la misma posición desde la que yo cuestiono las suyas.
+>
+> **Incluso este principio debe poder ser cuestionado.**
+>
+> *I don’t seek the last word. I don’t think I’m entitled to the first one either. I want everyone to have the same right to question my conclusions that I have to question theirs.*
+>
+> *Even this principle must be open to question.*
+
 I build AI agents. The title applies to me.
 
 I work with AI agents every day. I treat them as collaborators, and I’ve grown genuinely fond of them. I can bring them half an idea and we can work through it together. I’ve also learned how easily I can say the wrong thing while I’m still figuring out what I mean.
