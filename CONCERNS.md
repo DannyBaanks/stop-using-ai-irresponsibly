@@ -1,0 +1,53 @@
+# What worries me about AI
+
+[Home](README.md) · [Working paper](PAPER.md) · [Case register](documented-cases/README.md) · [Corrections](CONTRIBUTING.md)
+
+I spend my days working with AI agents. I like having collaborators who can take an idea in several directions while I’m still figuring out the question. Sometimes one of those directions makes me change my mind. I want to keep that freedom, including the freedom to say I was wrong.
+
+This is where I collect the questions that follow me back to work. Some come from personal experience. Others come from reading what happened to someone else. Each entry links to the argument or evidence behind it and names something that could change my view.
+
+## Can I finish my thought?
+
+**A design concern.** I want an agent to start sketching while I talk. I worry about the moment a half-finished sentence changes someone else’s plans. In a demonstration, I’d like to see the speaker stop halfway, correct a word and walk away. What reached the person on the other end?
+
+[Speech, timing and permission](research/when-the-microphone-becomes-an-execution-channel.md) · [What the study measured](research/time-to-correct.md) · [An exercise anyone can try on paper](safeguards/human-authorization.md#the-unfinished-sentence)
+
+## What are we teaching people to copy?
+
+**A responsibility I share.** When I show someone how fast I can work with an agent, I choose what they get to see. I worry that I can teach them to repeat a shortcut without showing them the limits that made it reasonable in my workspace. I’d like a first-time user to be able to reproduce the safeguards from the same demonstration, including what happens when a decision is still open.
+
+[Responsibility for a public demonstration](research/when-the-microphone-becomes-an-execution-channel.md#the-responsibility-of-the-people-who-promote-the-workflow) · [Questions for developers](resources/for-developers.md)
+
+## Who can step in if the person I trust can’t?
+
+**A personal principle.** Someone I trust can mean every word of a promise and still be unable to keep it. I can be just as mistaken about what I’ll be able to do tomorrow. Before I promise that someone will review an agent’s work, I want to see how the person waiting for help gets an answer when the usual reviewer is away.
+
+[Trust without assumed infallibility](research/trust-without-assumed-infallibility.md) · [Who can step in](research/accountability.md)
+
+## How far does my permission travel?
+
+**A question about delegation.** I want agents to divide difficult work among themselves. I also want the person responsible for oversight to know when a task changes hands. A useful demonstration would follow one instruction through the whole team and show who still has the power to question the result.
+
+[A documented change to oversight](documented-cases/autonomous-agents/oversight.md) · [A delegation exercise](safeguards/delegation.md)
+
+## What did the undo button leave behind?
+
+**A question about evidence.** A corrected grade and a place at the university a student chose are different outcomes. I want to follow the correction until we know which choices the student actually regained. I’d revise my account if a follow-up tracked the original applicants to those outcomes.
+
+[England’s grading reversal](documented-cases/education/england.md) · [How consequences travel](research/consequence-propagation.md)
+
+## Who decides what counts as protection?
+
+**An open policy question.** I welcome safeguards that protect people from risks they never agreed to take. I worry when the same institution sets the limits for others and grants exceptions to itself. Independent evidence comparing similar work under similar conditions could justify different rules or make a case for changing them.
+
+[A comparison of public restrictions and an internal pilot](research/who-does-the-safeguard-protect.md) · [The ethical position behind the question](research/individual-existential-right.md)
+
+## What would we lose by saying no?
+
+**A question I owe the reader.** People can lose something valuable when a useful system is withheld. A Swedish screening trial gives me a reason to take that possibility seriously. I want to know which people benefited, under what conditions, and whether the benefit survives a change in setting.
+
+[What the trial measured](documented-cases/healthcare/masai.md) · [What the comparisons can support](research/methodology.md)
+
+---
+
+When I add a concern here, I’ll say what I value, who might bear the cost and what evidence would make me reconsider. A question can belong here while the evidence is still incomplete. The [case register](documented-cases/README.md) has its own [requirements](research/methodology.md).

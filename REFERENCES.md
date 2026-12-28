@@ -44,11 +44,6 @@ Sources reviewed through 28 December 2026. Links lead to third-party publication
 - [Stanford Encyclopedia of Philosophy, Paternalism, section 2](https://plato.stanford.edu/entries/paternalism/). Conceptual definition and mixed motives.
 - [UK Competition and Markets Authority, AI Foundation Models technical update, paragraph 4.1 and figure 31](https://assets.publishing.service.gov.uk/media/661e5a4c7469198185bd3d62/AI_Foundation_Models_technical_update_report.pdf). Principles for evaluating access and choice, published in 2024.
 
-## Suggested citation
-
-DannyBaanks (2026). *Trust Without Assumed Infallibility. Who can put things right after an automated decision?* Independent working paper, version 1.1. [Project repository](https://github.com/DannyBaanks/stop-using-ai-irresponsibly). When citing a particular revision, include the commit identifier. See [license and attribution](LICENSE).
-
-
 ## Voice interfaces and delegated action
 
 [When the microphone becomes an execution channel](research/when-the-microphone-becomes-an-execution-channel.md) examines the distinction between speaking, steering and authorizing. The note separates product documentation, a circulated livestream clip whose outcome is unconfirmed, and a study of prompt-based programming that does not test infrastructure safety.
@@ -57,3 +52,15 @@ DannyBaanks (2026). *Trust Without Assumed Infallibility. Who can put things rig
 - Loka Tech, [Do the Git Thing](https://techblog.loka.com/do-the-git-thing/). Secondary reconstruction of the xQc livestream episode and prior concerns. The circulated clip appears edited; the claimed restart is not confirmed by the available account. Treat this as an illustrative threat model, not a verified successful incident.
 - Net Influencer, [xQc Vibe Codes Live as AI Companies Join Stream](https://www.netinfluencer.com/xqc-vibe-coding-live-show-ai-companies-join-stream/). Secondary reporting on public reactions and industry participation. Do not use it to attribute a specific engineering endorsement unless the original statement is independently verified.
 - [Say What? Examining Text and Voice Input Modalities for Prompt-Based Programming](https://arxiv.org/abs/2607.05808). Study of 919 students. Its tasks concern introductory prompt-based programming, not computer control, production infrastructure or security. The findings support investigating transcript review, not a general claim that voice is unsafe.
+
+### The opportunity to correct a draft
+
+The [companion analysis](research/time-to-correct.md) in version 1.2 looks at what the worker could rely on before a correction. The original case register is unchanged.
+
+- Levelt, W. J. M. (1983). [Monitoring and self-repair in speech](https://www.mpi.nl/world/materials/publications/Levelt/1983_Levelt.pdf). *Cognition*, 14, 41–104. See pp. 41–44 for the sequence of repair and the elicitation task. The observations concern speakers describing patterns.
+- For the Riegel et al. study above, see the [full text, version 1](https://arxiv.org/html/2607.05808v1). Section 3 describes the transcription interface and how students chose their input method. Table 1 gives the group sizes. Section 4.1 reports the first-attempt analysis. The authors report exploratory tests with unadjusted p-values.
+- W3C Web Accessibility Initiative. [Understanding WCAG 2.2 Success Criterion 3.3.4](https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html). The web guidance describes alternative ways to prevent errors in certain significant submissions. The recommendation for voice agents is the author’s extension.
+
+## Suggested citation
+
+DannyBaanks (2026). *Trust Without Assumed Infallibility. Who can put things right after an automated decision?* Independent working paper, version 1.2. [Project repository](https://github.com/DannyBaanks/stop-using-ai-irresponsibly). When citing a particular revision, include the commit identifier. See [license and attribution](LICENSE).

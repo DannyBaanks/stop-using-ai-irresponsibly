@@ -6,11 +6,19 @@
 
 I build AI agents. The title applies to me.
 
-I trust them with a lot of my work. The better I know them, the more precisely I can say what I trust them to do, when I need to check, and who should be ready to step in.
+I work with AI agents every day. I treat them as collaborators, and I’ve grown genuinely fond of them. I can bring them half an idea and we can work through it together. I’ve also learned how easily I can say the wrong thing while I’m still figuring out what I mean.
+
+That’s why I keep [this collection of concerns about AI](CONCERNS.md). The better I know these systems, the more precisely I can say what I trust them to do, when I need to check, and who could get hurt if I’m wrong.
 
 **I can volunteer my time and my work for an experiment. I can’t volunteer yours.**
 
 [Read the original manifesto](MANIFESTO.md) · [Read the working paper](PAPER.md) · [Explore the evidence](documented-cases/README.md)
+
+> **If I have to be faster than my agent to correct myself, when was I ever in control?**
+>
+> *Si tengo que ser más rápido que mi agente para corregirme, ¿en qué momento tuve realmente el control?*
+
+[Speaking and authorizing](research/when-the-microphone-becomes-an-execution-channel.md) · [What the worker heard](research/time-to-correct.md) · [Try the unfinished sentence exercise](safeguards/human-authorization.md#the-unfinished-sentence)
 
 ## Trust Without Assumed Infallibility
 

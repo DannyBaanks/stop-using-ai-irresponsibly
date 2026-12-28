@@ -2,7 +2,7 @@
 
 ## Who can put things right after an automated decision?
 
-**DannyBaanks** · Independent working paper · 28 December 2026 · Version 1.1
+**DannyBaanks** · Independent working paper · 28 December 2026 · Version 1.2
 
 [Evidence register](documented-cases/README.md) · [Method](research/methodology.md) · [References](REFERENCES.md) · [Personal position](MANIFESTO.md) · [Reuse](LICENSE)
 
@@ -15,6 +15,8 @@
 When an automated workflow fails, what evidence would show that the people who relied on it recovered their options? This paper examines nine documented responses across seven domains and a separate randomized comparison in health care. Three response records concern agents capable of acting through tools or delegating work. The others show how institutions turn outputs into consequential decisions. Among the selected response records, only the examination case reports a later group outcome matching even part of our downstream question. The remaining accounts document other endpoints, including product changes and operational recovery. That difference limits what a reader can infer about affected people. The paper proposes that trust be specified for a task, a set of conditions and a fallback with real authority. We offer review questions and ways to test that proposal. This small, purposively selected review cannot estimate how often automation fails or how often remedies work.
 
 ## 1. Why I trust agents enough to question them
+
+I work with AI agents every day and think of them as collaborators. One of the things I value most is being able to bring them an unfinished thought. When I’m still thinking out loud, what should they be free to do?
 
 Imagine a father who would do anything for his child. I trust him when he promises to collect the child from school. He gets sick. The most useful question that afternoon is who else is allowed to pick up the child and can get there on time.
 
@@ -117,6 +119,18 @@ A safeguard is itself a decision that can affect a person outside the room. I wo
 In December 2026, [Anthropic described restrictions on assistance with language model pretraining](https://www.anthropic.com/news/expanding-safeguards-ai-research) that its internal research models do not share. It also [reported a fourteen-day pilot](https://www.anthropic.com/news/piloting-a-speed-limit) that temporarily limited certain uses of one new internal model. Staff could continue the work with other models. We can verify a difference in rules. The available measurements do not establish how much either side’s research slowed.
 
 The [policy comparison](research/who-does-the-safeguard-protect.md) asks when protection risks becoming harmful paternalism and whether a provider could gain a competitive advantage even with a genuine safety purpose. It examines both possibilities as hypotheses, separately from the case series. I would ask an independent reviewer to compare teams doing similar work under comparable controls. If the decision changes when the employer changes, which risk explains the difference?
+
+### 6.2 How much time do I have to correct myself?
+
+> If I have to be faster than my agent to correct myself, when was I ever in control?
+
+Imagine saying “Move the shift to Tuesday … sorry, Thursday.” A perfect transcript would include both days. A scheduling assistant could prepare both options as I speak. If the assistant sends a Tuesday assignment while I pause, a parent may start arranging child care before I finish the sentence.
+
+[Levelt (1983, pp. 41–44)](https://www.mpi.nl/world/materials/publications/Levelt/1983_Levelt.pdf) describes how speakers interrupt and repair their own speech. [Riegel and colleagues (2026, sections 3–4)](https://arxiv.org/html/2607.05808v1) studied programming prompts in a setting where students could inspect dictated text before submitting it. Both studies help frame the question. Neither measured a person’s ability to stop an agent acting in real time.
+
+I propose testing what happens when the speaker never gets to say the next word. For a consequential change outside an existing mandate, the last authorized schedule should stay in effect. A reviewer should be able to hear or read the proposed change, revise it and explicitly approve that version. This leaves room for rapid drafting and for people who rely on speech to make the entire decision.
+
+The [research note](research/when-the-microphone-becomes-an-execution-channel.md) distinguishes speaking, steering and authorizing. A [closer reading of the study](research/time-to-correct.md) shows why the comparison leaves the timing question open. The [exercise](safeguards/human-authorization.md#the-unfinished-sentence) looks for the first moment another person could rely on the change. This is a proposal outside the case series.
 
 ## 7. What could change this conclusion?
 
