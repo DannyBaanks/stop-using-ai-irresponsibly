@@ -40,6 +40,12 @@ The [paper](PAPER.md) follows that question through **nine documented responses 
 | What to ask during a demonstration | [Approval](safeguards/human-authorization.md) · [Permissions](safeguards/permission-boundaries.md) · [Delegation](safeguards/delegation.md) · [Recovery](safeguards/reversibility.md) |
 | What you can do today | [People affected](resources/for-users.md) · [Developers](resources/for-developers.md) · [Organizations](resources/for-organizations.md) |
 
+## When an answer raises another question
+
+I wanted an agent to wait for my approval. Suppose it does. **What gave me the authority to approve that decision for somebody else?**
+
+[Follow the argument from permission to power](research/who-authorizes-the-auditor.md) · [Explore the questions and objections](CONCERNS.md) · [Challenge an answer](CONTRIBUTING.md#to-challenge-an-answer)
+
 ## What would change my mind?
 
 Show me a safeguard that preserved someone’s choice, a benefit we missed, or a correction that reached further than the record here shows. Evidence that challenges the argument belongs here too.

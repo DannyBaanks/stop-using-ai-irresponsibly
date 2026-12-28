@@ -61,6 +61,13 @@ The [companion analysis](research/time-to-correct.md) in version 1.2 looks at wh
 - For the Riegel et al. study above, see the [full text, version 1](https://arxiv.org/html/2607.05808v1). Section 3 describes the transcription interface and how students chose their input method. Table 1 gives the group sizes. Section 4.1 reports the first-attempt analysis. The authors report exploratory tests with unadjusted p-values.
 - W3C Web Accessibility Initiative. [Understanding WCAG 2.2 Success Criterion 3.3.4](https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html). The web guidance describes alternative ways to prevent errors in certain significant submissions. The recommendation for voice agents is the author’s extension.
 
+## Questions about power and review
+
+[Who authorizes the auditor?](research/who-authorizes-the-auditor.md) is a philosophical essay accompanying the collection. Its scheduling dispute is fictional. These readings clarify the concepts used in the argument.
+
+- *Stanford Encyclopedia of Philosophy*, [Russell’s Paradox, section 1](https://plato.stanford.edu/entries/russell-paradox/). The membership condition that yields a contradiction and the corresponding structure for a general relation.
+- *Stanford Encyclopedia of Philosophy*, [Authority, section 1](https://plato.stanford.edu/entries/authority/) and [Political Legitimacy, section 1](https://plato.stanford.edu/entries/legitimacy/). Different accounts of the power to make decisions, the right to rule and the justification of authority. The application to agents and workplace scheduling is my own.
+
 ## Suggested citation
 
 DannyBaanks (2026). *Trust Without Assumed Infallibility. Who can put things right after an automated decision?* Independent working paper, version 1.2. [Project repository](https://github.com/DannyBaanks/stop-using-ai-irresponsibly). When citing a particular revision, include the commit identifier. See [license and attribution](LICENSE).

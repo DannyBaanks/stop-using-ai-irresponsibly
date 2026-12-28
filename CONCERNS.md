@@ -6,11 +6,15 @@ I spend my days working with AI agents. I like having collaborators who can take
 
 This is where I collect the questions that follow me back to work. Some come from personal experience. Others come from reading what happened to someone else. Each entry links to the argument or evidence behind it and names something that could change my view.
 
+I want to keep the moment an answer stops working. Each objection below tests an answer and opens another question. You can [challenge the argument too](CONTRIBUTING.md#to-challenge-an-answer).
+
 ## Can I finish my thought?
 
 **A design concern.** I want an agent to start sketching while I talk. I worry about the moment a half-finished sentence changes someone else’s plans. In a demonstration, I’d like to see the speaker stop halfway, correct a word and walk away. What reached the person on the other end?
 
 [Speech, timing and permission](research/when-the-microphone-becomes-an-execution-channel.md) · [What the study measured](research/time-to-correct.md) · [An exercise anyone can try on paper](safeguards/human-authorization.md#the-unfinished-sentence)
+
+**Objection.** I could have agreed in advance to let the agent handle routine changes. Making me repeat that decision every time could make the tool harder to use. Which change would take us beyond what I agreed to?
 
 ## What are we teaching people to copy?
 
@@ -18,11 +22,15 @@ This is where I collect the questions that follow me back to work. Some come fro
 
 [Responsibility for a public demonstration](research/when-the-microphone-becomes-an-execution-channel.md#the-responsibility-of-the-people-who-promote-the-workflow) · [Questions for developers](resources/for-developers.md)
 
+**Objection.** A five-minute demonstration can’t teach every setting. Which protections would someone following along get by default, and which missing one would make my example unsafe to copy?
+
 ## Who can step in if the person I trust can’t?
 
 **A personal principle.** Someone I trust can mean every word of a promise and still be unable to keep it. I can be just as mistaken about what I’ll be able to do tomorrow. Before I promise that someone will review an agent’s work, I want to see how the person waiting for help gets an answer when the usual reviewer is away.
 
 [Trust without assumed infallibility](research/trust-without-assumed-infallibility.md) · [Who can step in](research/accountability.md)
+
+**Objection.** The substitute might be available immediately and still lack the power to change anything. What can they do for the person waiting before the deadline passes?
 
 ## How far does my permission travel?
 
@@ -30,11 +38,15 @@ This is where I collect the questions that follow me back to work. Some come fro
 
 [A documented change to oversight](documented-cases/autonomous-agents/oversight.md) · [A delegation exercise](safeguards/delegation.md)
 
+**Objection.** Every handoff could honor my instructions exactly, even if I had no business making the decision in the first place. [Who gave me that authority?](research/who-authorizes-the-auditor.md)
+
 ## What did the undo button leave behind?
 
 **A question about evidence.** A corrected grade and a place at the university a student chose are different outcomes. I want to follow the correction until we know which choices the student actually regained. I’d revise my account if a follow-up tracked the original applicants to those outcomes.
 
 [England’s grading reversal](documented-cases/education/england.md) · [How consequences travel](research/consequence-propagation.md)
+
+**Objection.** Someone might now prefer the alternative they found. If I automatically restore the original arrangement, whose choice have I restored?
 
 ## Who decides what counts as protection?
 
@@ -42,12 +54,15 @@ This is where I collect the questions that follow me back to work. Some come fro
 
 [A comparison of public restrictions and an internal pilot](research/who-does-the-safeguard-protect.md) · [The ethical position behind the question](research/individual-existential-right.md)
 
+**Objection.** One team may have safeguards another team lacks. If both teams could demonstrate the same protections, would the restriction still follow the name on the door?
+
 ## What would we lose by saying no?
 
 **A question I owe the reader.** People can lose something valuable when a useful system is withheld. A Swedish screening trial gives me a reason to take that possibility seriously. I want to know which people benefited, under what conditions, and whether the benefit survives a change in setting.
 
 [What the trial measured](documented-cases/healthcare/masai.md) · [What the comparisons can support](research/methodology.md)
 
+**Objection.** A benefit averaged across a group can leave some people worse off. Whose experience would lead me to narrow a recommendation that helped others?
 
 ## Who gave authority its authority?
 
@@ -61,6 +76,13 @@ I do not have a complete answer. I want to keep the question open rather than di
 
 [The authority recursion and its limits](research/authority-and-legitimacy.md) · [Individual existential rights](research/individual-existential-right.md) · [Delegation](safeguards/delegation.md)
 
+### Would a veto for everyone solve it?
+
+**Objection.** Two people need the same evening off. Each can veto a schedule that puts them on duty. While everyone waits, both may lose the chance to make plans.
+
+**Where that leaves me.** I can accept a decision deadline and still question the rule that settled the dispute. Who could change that rule if it also protects the person who wrote it?
+
+[Follow the objections through a fictional shift dispute](research/who-authorizes-the-auditor.md) · [Add a counterexample](CONTRIBUTING.md#to-challenge-an-answer)
 
 ---
 
