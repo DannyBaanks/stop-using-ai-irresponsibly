@@ -48,6 +48,20 @@ This is where I collect the questions that follow me back to work. Some come fro
 
 [What the trial measured](documented-cases/healthcare/masai.md) · [What the comparisons can support](research/methodology.md)
 
+
+## Who gave authority its authority?
+
+**An open philosophical question.** I keep returning to a problem that resembles Russell's paradox in its structure, though it is not the same formal contradiction. An authority sets the rules for who may exercise authority. But what legitimizes that authority? If a higher authority validates it, what legitimizes the higher one? If two authorities validate each other, what validates the arrangement they form?
+
+The question becomes practical when applied to AI systems. A system can follow every rule, pass every audit and enforce every permission exactly as designed while the original rules remain unjustified. Technical verification can establish whether a rule was followed; it cannot, by itself, establish whether the rule deserved to govern.
+
+Delegation adds another layer: if I do not have legitimate authority to decide something on another person's behalf, what gives me the authority to delegate that decision to an AI system?
+
+I do not have a complete answer. I want to keep the question open rather than disguise a provisional position as a finished proposal.
+
+[The authority recursion and its limits](research/authority-and-legitimacy.md) · [Individual existential rights](research/individual-existential-right.md) · [Delegation](safeguards/delegation.md)
+
+
 ---
 
 When I add a concern here, I’ll say what I value, who might bear the cost and what evidence would make me reconsider. A question can belong here while the evidence is still incomplete. The [case register](documented-cases/README.md) has its own [requirements](research/methodology.md).
