@@ -68,6 +68,13 @@ The [companion analysis](research/time-to-correct.md) in version 1.2 looks at wh
 - *Stanford Encyclopedia of Philosophy*, [Russell’s Paradox, section 1](https://plato.stanford.edu/entries/russell-paradox/). The membership condition that yields a contradiction and the corresponding structure for a general relation.
 - *Stanford Encyclopedia of Philosophy*, [Authority, section 1](https://plato.stanford.edu/entries/authority/) and [Political Legitimacy, section 1](https://plato.stanford.edu/entries/legitimacy/). Different accounts of the power to make decisions, the right to rule and the justification of authority. The application to agents and workplace scheduling is my own.
 
+## Professional responsibility and public demonstrations
+
+The [personal essay](research/what-i-owe-my-users.md) and [discussion of public demonstrations](research/when-hype-outruns-reasoning.md) draw on professional guidance. Their examples are fictional and the proposed exercise has no reported results.
+
+- Association for Computing Machinery. [ACM Code of Ethics and Professional Conduct](https://www.acm.org/binaries/content/assets/about/acm-code-of-ethics-booklet.pdf), also in [Spanish](https://www.acm.org/binaries/content/assets/about/codigo-de-etica-y-conducta-profesional-de-acm.pdf). Sections 2.5 and 3.7 address assessment of risk and the changing duties of teams whose systems become part of society’s infrastructure. The introduction to section 3 includes informal influence in its discussion of leadership. These are professional ethics guidelines. They establish no finding about a particular person or product.
+- National Institute of Standards and Technology. [AI Risk Management Framework Playbook, MAP 1.1 and 5.1](https://airc.nist.gov/airmf-resources/playbook/map/). Guidance on identifying the context of use and assessing the likelihood and magnitude of effects, including effects downstream. The comparison between two demonstration setups is this project’s proposal.
+
 ## Suggested citation
 
 DannyBaanks (2026). *Trust Without Assumed Infallibility. Who can put things right after an automated decision?* Independent working paper, version 1.2. [Project repository](https://github.com/DannyBaanks/stop-using-ai-irresponsibly). When citing a particular revision, include the commit identifier. See [license and attribution](LICENSE).

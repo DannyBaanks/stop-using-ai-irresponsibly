@@ -55,6 +55,12 @@ I wanted an agent to wait for my approval. Suppose it does. **What gave me the a
 
 [Follow the argument from permission to power](research/who-authorizes-the-auditor.md) · [Explore the questions and objections](CONCERNS.md) · [Challenge an answer](CONTRIBUTING.md#to-challenge-an-answer)
 
+## Mi pensadero
+
+This is my [personal notebook](CONCERNS.md). After writing the question at the top of this page, I went back to the systems I build. What did I assume I could decide for the people who use them?
+
+[What I owe someone who chooses my software](research/what-i-owe-my-users.md) · [When hype outruns reasoning](research/when-hype-outruns-reasoning.md) · [Try the demo on a fresh installation](resources/for-developers.md#what-survives-the-short-version)
+
 ## What would change my mind?
 
 Show me a safeguard that preserved someone’s choice, a benefit we missed, or a correction that reached further than the record here shows. Evidence that challenges the argument belongs here too.

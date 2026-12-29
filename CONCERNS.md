@@ -8,6 +8,22 @@ This is where I collect the questions that follow me back to work. Some come fro
 
 I want to keep the moment an answer stops working. Each objection below tests an answer and opens another question. You can [challenge the argument too](CONTRIBUTING.md#to-challenge-an-answer).
 
+## What did you agree to when you chose my software?
+
+**A question for me.** “Nobody has to use it” is an easy thing to say when I’m the one who built it. If you asked my agent to edit a document, what did you have every reason to expect it would leave alone?
+
+**Objection.** I can’t anticipate every use or promise a perfect release. But I can tell you what I tested, make it possible to limit the change and help put things right when I get it wrong. What would you need from me if the software did exactly what I designed it to do and the design was the problem?
+
+[What I owe my users](research/what-i-owe-my-users.md) · [Question a design decision](CONTRIBUTING.md#to-challenge-an-answer)
+
+## Does a greater duty to protect give me more authority?
+
+**A question about the job.** I expect a butcher to handle food with care. That duty comes with the work. If a system I build becomes part of somebody else’s daily routine, what precautions should become part of mine?
+
+**Objection.** Preventing some harms may require me to intervene quickly. How could I make that intervention narrow, temporary and open to challenge, especially if I benefit from keeping it in place?
+
+[The limits of the butcher analogy](research/what-i-owe-my-users.md#where-the-analogy-stops) · [Who can question the rule?](research/who-authorizes-the-auditor.md)
+
 ## Can I finish my thought?
 
 **A design concern.** I want an agent to start sketching while I talk. I worry about the moment a half-finished sentence changes someone else’s plans. In a demonstration, I’d like to see the speaker stop halfway, correct a word and walk away. What reached the person on the other end?
@@ -23,6 +39,8 @@ I want to keep the moment an answer stops working. Each objection below tests an
 [Responsibility for a public demonstration](research/when-the-microphone-becomes-an-execution-channel.md#the-responsibility-of-the-people-who-promote-the-workflow) · [Questions for developers](resources/for-developers.md)
 
 **Objection.** A five-minute demonstration can’t teach every setting. Which protections would someone following along get by default, and which missing one would make my example unsafe to copy?
+
+**A way to find out.** Give someone the short version of the demonstration and an ordinary installation. [What reaches them first, the shortcut or the safeguard?](research/when-hype-outruns-reasoning.md)
 
 ## Who can step in if the person I trust can’t?
 
