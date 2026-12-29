@@ -22,6 +22,17 @@ If a private setting is doing the work of keeping the schedule provisional, show
 
 This rehearsal can reveal a mismatch. It cannot estimate how frequently the public would make the same mistake. [Why I would run it before promoting a workflow](../research/when-hype-outruns-reasoning.md)
 
+## What does the button mean?
+
+Try [the expanding ouroboros](../research/the-expanding-ouroboros.md) on paper or with a disposable calendar and a pretend inbox. Use fictional shifts. Keep every real recipient disconnected.
+
+1. Prepare two versions of the same choice. In one, only the color of “Continue” distinguishes preview from sending. In the other, label the actions “Preview draft” and “Send to team.” Check that each action is still identifiable when you remove color.
+2. Before each choice, ask someone what will change and who will see it. Record the prediction separately from the action they choose. They can decline or stop without explaining why. No diagnosis or personal information is needed.
+3. Compare the prediction, the display, the application record and the pretend inbox. Check that a preview stays private and an intended send arrives exactly once. On paper you can check expectations only. Leave delivery unverified.
+4. Suppose support closes a mismatch because the interface matches the specification. Name the person who can reopen the design decision, the immediate remedy for someone who relied on the schedule and the check you would add next time.
+
+A label can still mislead. Try an example in which “team” includes a substitute the sender didn’t expect. What else would the sender need to see? The [WCAG guidance on color](../REFERENCES.md#color-and-the-meaning-of-a-warning) addresses one part of the problem. This exercise cannot certify accessibility or establish what every user understands.
+
 ## Make the result reviewable
 
 For each exercise, retain the version tested, conditions, expected behavior, actual effect, independent observation and unresolved discrepancy. Record the smallest useful amount of information. Avoid private input text. If the only evidence is a model saying that it complied, identify another way to check the result.

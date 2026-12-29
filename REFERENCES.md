@@ -75,6 +75,10 @@ The [personal essay](research/what-i-owe-my-users.md) and [discussion of public 
 - Association for Computing Machinery. [ACM Code of Ethics and Professional Conduct](https://www.acm.org/binaries/content/assets/about/acm-code-of-ethics-booklet.pdf), also in [Spanish](https://www.acm.org/binaries/content/assets/about/codigo-de-etica-y-conducta-profesional-de-acm.pdf). Sections 2.5 and 3.7 address assessment of risk and the changing duties of teams whose systems become part of society’s infrastructure. The introduction to section 3 includes informal influence in its discussion of leadership. These are professional ethics guidelines. They establish no finding about a particular person or product.
 - National Institute of Standards and Technology. [AI Risk Management Framework Playbook, MAP 1.1 and 5.1](https://airc.nist.gov/airmf-resources/playbook/map/). Guidance on identifying the context of use and assessing the likelihood and magnitude of effects, including effects downstream. The comparison between two demonstration setups is this project’s proposal.
 
+## Color and the meaning of a warning
+
+- W3C. [Web Content Accessibility Guidelines 2.2, success criterion 1.4.1, Use of Color](https://www.w3.org/TR/WCAG22/#use-of-color) and [the accompanying explanation](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html). The criterion addresses reliance on color alone as a visual cue. The [essay](research/the-expanding-ouroboros.md) and [proposed exercise](resources/for-developers.md#what-does-the-button-mean) ask a further question about the recipient a person expected. The metaphor and the three dimensions of reality are the author’s proposal.
+
 ## Suggested citation
 
 DannyBaanks (2026). *Trust Without Assumed Infallibility. Who can put things right after an automated decision?* Independent working paper, version 1.2. [Project repository](https://github.com/DannyBaanks/stop-using-ai-irresponsibly). When citing a particular revision, include the commit identifier. See [license and attribution](LICENSE).

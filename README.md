@@ -61,6 +61,12 @@ This is my [personal notebook](CONCERNS.md). After writing the question at the t
 
 [What I owe someone who chooses my software](research/what-i-owe-my-users.md) · [When hype outruns reasoning](research/when-hype-outruns-reasoning.md) · [Try the demo on a fresh installation](resources/for-developers.md#what-survives-the-short-version)
 
+> **¿Quién tiene permiso de dar por cerrado el círculo cuando las consecuencias siguen abiertas para alguien más?**
+>
+> *Who gets to close the loop while someone else is still living with the consequences?*
+
+[El uróboros expansivo](research/el-uroboros-expansivo.md) · [The expanding ouroboros](research/the-expanding-ouroboros.md) · [Who checks the agent that explains an agreement?](research/who-checks-the-explanation.md)
+
 ## What would change my mind?
 
 Show me a safeguard that preserved someone’s choice, a benefit we missed, or a correction that reached further than the record here shows. Evidence that challenges the argument belongs here too.

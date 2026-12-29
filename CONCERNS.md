@@ -8,6 +8,30 @@ This is where I collect the questions that follow me back to work. Some come fro
 
 I want to keep the moment an answer stops working. Each objection below tests an answer and opens another question. You can [challenge the argument too](CONTRIBUTING.md#to-challenge-an-answer).
 
+## Who owns reality when a warning goes unseen?
+
+**A question about evidence.** My log records a change of color. A colleague says she couldn’t tell that pressing the button would send a draft to the whole team. Which of us gets to decide whether I warned her?
+
+**Objection.** My colleague can be mistaken about what the software did. I can be mistaken about what my log proves. I’d ask her what she expected and check the actual delivery separately. If our accounts are compatible, why did my review process treat one as evidence against the other?
+
+[El uróboros expansivo](research/el-uroboros-expansivo.md) · [The expanding ouroboros](research/the-expanding-ouroboros.md) · [Try the button exercise](resources/for-developers.md#what-does-the-button-mean)
+
+## Who gets to break the circle?
+
+**A question about feedback.** I want a consequence to find its way back to someone who can change the decision. But I can close every complaint by confirming that my software works as designed. Where can someone challenge the design itself?
+
+**Objection.** The person affected may want to leave. If my only way to improve requires them to stay, I’ve given them another job. What would I have to learn to do without them?
+
+[Where the metaphor runs out](research/the-expanding-ouroboros.md#an-objection-to-my-own-snake) · [Who can change the rule?](research/who-authorizes-the-auditor.md)
+
+## What would count as a successful explanation?
+
+**A use of AI I want.** I’d like an agent to explain a service agreement in words I understand. If I understand it and decide against signing up, would the people who built the agent count that as a success?
+
+**Objection.** A clear explanation can still leave me unable to use the service as promised. Who in the company would try the whole sequence, from the question I asked to the files I expected to get back?
+
+[Compare two explanations of the same fictional clause](research/who-checks-the-explanation.md) · [Responsibility across teams](research/accountability.md)
+
 ## What did you agree to when you chose my software?
 
 **A question for me.** “Nobody has to use it” is an easy thing to say when I’m the one who built it. If you asked my agent to edit a document, what did you have every reason to expect it would leave alone?
