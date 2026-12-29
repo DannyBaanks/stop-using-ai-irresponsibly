@@ -27,6 +27,13 @@ Sources reviewed through 28 December 2026. Links lead to third-party publication
 | F1 | [New York State Department of Financial Services, March 2021, pp. 6–10](https://www.dfs.ny.gov/system/files/documents/2021/03/rpt_202103_apple_card_investigation.pdf) | Regulatory findings on complaints, underwriting, review and transparency |
 | P1 | Garante per la protezione dei dati personali, [April 2023 requirements](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9874751) and [28 April account of measures](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9881490) | An order and a later statement on the response, with an English rendering on the second page |
 
+## The author’s own incident
+
+[S1](documented-cases/autonomous-agents/my-monorepo.md) is a self-report outside the nine response records. Its sources were read on 29 December 2026.
+
+- DannyBaanks, [issue 118331 in the Claude Code repository](https://github.com/anthropics/claude-code/issues/118331), opened 17 December 2026 in Mexico City (18 December UTC), with [the 19 December account of the second deletion](https://github.com/anthropics/claude-code/issues/118331#issuecomment-7875917502). The operator’s account of both deletions, the permission modes and the recovery.
+- DannyBaanks, [issue 120560](https://github.com/anthropics/claude-code/issues/120560), 25 December 2026. The operator’s count of blocked commands, with its method and limits. It mentions one deletion where the earlier thread documents two, and S1 corrects its description of the ten blocks.
+
 ## Practice guidance and exclusions
 
 - [NIST AI RMF Playbook, MANAGE 4.1](https://airc.nist.gov/airmf-resources/playbook/manage/). Monitoring, appeals, recovery and change after deployment.
