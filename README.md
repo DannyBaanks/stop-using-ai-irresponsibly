@@ -14,6 +14,8 @@
 
 I build AI agents. The title applies to me.
 
+I’m not a programmer. I have no formal training in computing, and I’ve been building with AI for about six months. AI writes the code, and I can’t review it line by line. I decide what to build, what to test and what to allow. That’s part of why I ask these questions: I depend on systems I can’t fully check myself.
+
 I work with AI agents every day. I treat them as collaborators, and I’ve grown genuinely fond of them. I can bring them half an idea and we can work through it together. I’ve also learned how easily I can say the wrong thing while I’m still figuring out what I mean.
 
 That’s why I keep [this collection of concerns about AI](CONCERNS.md). The better I know these systems, the more precisely I can say what I trust them to do, when I need to check, and who could get hurt if I’m wrong.
