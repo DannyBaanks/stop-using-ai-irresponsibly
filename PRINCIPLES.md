@@ -10,7 +10,7 @@ I can trust someone’s commitment completely and still arrange help if they can
 
 ## 2. Ability and authority answer different questions
 
-Being able to understand a request says nothing about who may approve it. Record the specific permission needed to change someone else’s situation and enforce it where the change takes effect. [Permission boundaries](safeguards/permission-boundaries.md)
+Being able to understand a request says nothing about who may approve it. Record the specific permission needed to change someone else’s situation and enforce it where the change takes effect. [Permission boundaries](safeguards/permission-boundaries.md) · [When I got this wrong](research/i-gave-them-permission.md)
 
 ## 3. Responsibility follows the effects
 

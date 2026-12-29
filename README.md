@@ -41,6 +41,7 @@ The [paper](PAPER.md) follows that question through **nine documented responses 
 | If you want to understand… | Start here |
 | --- | --- |
 | What happened and what changed | [Case register and primary sources](documented-cases/README.md) · [Research method](research/methodology.md) · [Annotated sources](REFERENCES.md) |
+| What happened when it was my turn | [My agents deleted my own work twice](documented-cases/autonomous-agents/my-monorepo.md) · [I gave them permission](research/i-gave-them-permission.md) |
 | How far a decision can travel | [A corrected grade and a university place](documented-cases/education/england.md) · [Following a consequence](research/consequence-propagation.md) |
 | Who can put things right | [Responsibility across the workflow](research/accountability.md) · [Trust and its limits](research/trust-without-assumed-infallibility.md) |
 | Who gets to set the limits on research | [Anthropic’s public restrictions, its internal pilot and the case for independent review](research/who-does-the-safeguard-protect.md) |

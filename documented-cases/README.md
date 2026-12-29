@@ -21,6 +21,14 @@ Each row is a decision in a particular setting. The links lead to chronologies, 
 
 The last two columns are our interpretation of the appropriate dependency and fallback. They make no claim that a particular intervention occurred.
 
+## A record of my own, outside the count
+
+| Record | What the sources document | Reasonable reliance to examine | Who could intervene if that failed? |
+| --- | --- | --- | --- |
+| [S1 · My monorepo and Claude Code](autonomous-agents/my-monorepo.md) | My own reports of two deletions, a guard that failed and a partial recovery. | Cleaning up one project leaves the others alone. | Me, and the provider of the tool |
+
+I’m the operator, the witness and the author, so this record stays out of the paper’s nine responses and the follow-up table below. [Why it’s separate](../research/methodology.md#a-self-reported-record-outside-the-count).
+
 ## How far can we follow the correction?
 
 The unit here is **one response record**. We ask whether the cited material reports a later outcome for an identifiable affected group beyond the immediate correction. See the [coding rule](../research/methodology.md). “Unknown” describes this review’s evidence, never a finding of failure.

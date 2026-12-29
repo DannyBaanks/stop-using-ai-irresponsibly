@@ -30,6 +30,12 @@ For example, the [EEOC’s iTutorGroup complaint announcement](https://www.eeoc.
 
 We exclude anonymous anecdotes, planned-only fixes and descriptions that would require disclosing a sensitive procedure to substantiate our account. We omit operational details from the summaries. The underlying records were written for different audiences and may contain technical material.
 
+## A self-reported record outside the count
+
+[S1](../documented-cases/autonomous-agents/my-monorepo.md) was added on 29 December 2026, after the review closed. It describes an incident in which I was the operator, the person affected and the main witness. Its sources are my own public reports, read again that day. I chose it because it happened to me, so it did not go through the search described above, and a self-assigned code for its outcome would test nothing.
+
+It therefore changes no count, table or conclusion in the paper. The nine response records, the three agent records and the comparison trial remain as they were. S1 is here because a project that asks others to disclose their failures should disclose its author’s. Unlike the other records, S1 also uses private material: transcripts and settings on my computer, which Claude read on 29 December. The record says which statements depend on them. Nobody independent has reviewed them.
+
 ## Extraction and decision rule
 
 1. Record the system, dates, roles and precise action. Link every factual passage to a primary record or clearly identify its secondary source. A vendor can attest to a deployment. A complainant can describe an experience. Neither alone measures prevalence.

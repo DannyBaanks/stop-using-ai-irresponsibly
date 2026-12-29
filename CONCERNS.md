@@ -8,6 +8,14 @@ This is where I collect the questions that follow me back to work. Some come fro
 
 I want to keep the moment an answer stops working. Each objection below tests an answer and opens another question. You can [challenge the argument too](CONTRIBUTING.md#to-challenge-an-answer).
 
+## What could my agent delete without asking me?
+
+**A question for me.** In December, agents I was running deleted my own repository twice. Claude wrote the commands. I chose the settings that let them run. Which of those choices would I defend if the work had been yours?
+
+**Objection.** An approval for every command would wear me out, and I’d start approving without reading. Which few actions deserve a refusal that neither the agent nor I can skip in a hurry?
+
+[I gave them permission](research/i-gave-them-permission.md) · [What the reports support](documented-cases/autonomous-agents/my-monorepo.md)
+
 ## Who owns reality when a warning goes unseen?
 
 **A question about evidence.** My log records a change of color. A colleague says she couldn’t tell that pressing the button would send a draft to the whole team. Which of us gets to decide whether I warned her?

@@ -50,3 +50,5 @@ I want more room to experiment. Part of building that freedom is knowing where m
 If you’re the one whose Tuesday changes, what would you want the people building this to ask you first?
 
 *This is a personal position and an invitation to discuss it. The example is hypothetical. I’m making no allegation about any person or organization.*
+
+*Added 29 December 2026: [the real example I left out](research/i-gave-them-permission.md) is my own.*

@@ -6,6 +6,8 @@
 
 [Evidence register](documented-cases/README.md) · [Method](research/methodology.md) · [References](REFERENCES.md) · [Personal position](MANIFESTO.md) · [Reuse](LICENSE)
 
+**How AI was used.** AI tools assisted with searching, drafting, comparison and editing. A single AI-assisted editorial pass produced the coding of the cases, with no independent second coder. DannyBaanks proposed the central argument and editorial scope. [Method and limits](research/methodology.md).
+
 > **¿Quién te dio permiso para decidir por quienes van a recibir las consecuencias?**
 >
 > *Who gave you permission to decide for the people who will live with the consequences?*
@@ -144,4 +146,4 @@ I want agents I can trust with more work. Knowing where that trust stops is part
 
 ---
 
-**Sources and disclosure.** The [annotated references](REFERENCES.md) and linked case records identify primary materials, dates, source roles and unresolved questions. The [method](research/methodology.md) explains selection and coding. DannyBaanks proposed the central argument and editorial scope. AI tools assisted with searching, drafting, comparison and editing. The project welcomes [sourced corrections and contrary evidence](CONTRIBUTING.md).
+**Sources and disclosure.** The [annotated references](REFERENCES.md) and linked case records identify primary materials, dates, source roles and unresolved questions. The [method](research/methodology.md) explains selection and coding. The note on [how AI was used](#trust-without-assumed-infallibility) is at the top of this paper. The project welcomes [sourced corrections and contrary evidence](CONTRIBUTING.md).
