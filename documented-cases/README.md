@@ -29,6 +29,14 @@ The last two columns are our interpretation of the appropriate dependency and fa
 
 I’m the operator, the witness and the author, so this record stays out of the paper’s nine responses and the follow-up table below. [Why it’s separate](../research/methodology.md#a-self-reported-record-outside-the-count).
 
+## A record tied to my own tool, outside the count
+
+| Record | What the sources document | Reasonable reliance to examine | Who could intervene if that failed? |
+| --- | --- | --- | --- |
+| [P2 · Umber Finch](privacy/umber-finch.md) | A fraud test ended and its code removed. The provider says the code was broader than needed. | A person can find out what an app may check on their computer. | Provider |
+
+I publish a tool about this case, and the tool got something wrong. [Why it’s separate](../research/methodology.md#a-record-tied-to-my-own-tool). Whether the collected data was deleted is unknown from these sources.
+
 ## How far can we follow the correction?
 
 The unit here is **one response record**. We ask whether the cited material reports a later outcome for an identifiable affected group beyond the immediate correction. See the [coding rule](../research/methodology.md). “Unknown” describes this review’s evidence, never a finding of failure.

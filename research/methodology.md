@@ -36,6 +36,12 @@ We exclude anonymous anecdotes, planned-only fixes and descriptions that would r
 
 It therefore changes no count, table or conclusion in the paper. The nine response records, the three agent records and the comparison trial remain as they were. S1 is here because a project that asks others to disclose their failures should disclose its author’s. Unlike the other records, S1 also uses private material: transcripts and settings on my computer, which Claude read on 29 December. The record says which statements depend on them. Nobody independent has reviewed them.
 
+## A record tied to my own tool
+
+[P2](../documented-cases/privacy/umber-finch.md) was added on 30 December 2026, after the review closed. I chose it because I had just published a tool about it, so it did not go through the search described above. It changes no count, table or conclusion in the paper.
+
+Its sources are the provider’s public statement, read that day, and our own analysis of 15 official Linux packages. The analysis publishes hashes, methods and results. It leaves out the provider’s code. Claude did that analysis, and its maker is the provider under review. Nobody independent has reviewed it.
+
 ## Extraction and decision rule
 
 1. Record the system, dates, roles and precise action. Link every factual passage to a primary record or clearly identify its secondary source. A vendor can attest to a deployment. A complainant can describe an experience. Neither alone measures prevalence.
