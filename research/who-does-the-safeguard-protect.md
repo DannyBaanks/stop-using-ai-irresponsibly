@@ -44,6 +44,8 @@ Imagine an independent researcher deciding whether to spend another week on an i
 
 The June change gives us a narrower lesson we can defend. A system can pursue a protective goal while withholding information a person needs to judge its output. Making the intervention visible restores one part of that choice. Whether the alternative model provides adequate help is a further question.
 
+*Added 30 December 2026: a later record raises the same question about notice. [A fraud test in Claude Desktop](../documented-cases/privacy/umber-finch.md) ended after the company said its code was broader than needed.*
+
 ## Is this harmful paternalism?
 
 In one influential [account of paternalism](https://plato.stanford.edu/entries/paternalism/), someone interferes with a person’s choices for that person’s own good. Anthropic’s [stated reasons](https://www.anthropic.com/news/expanding-safeguards-ai-research) concern harm to third parties, the pace of AI development and a geopolitical preference for democracies to retain a lead. Those reasons raise different questions. A geopolitical goal deserves explicit public debate. It is also distinct from a particular company seeking a commercial lead.

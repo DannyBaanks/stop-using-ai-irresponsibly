@@ -34,6 +34,13 @@ Sources reviewed through 28 December 2026. Links lead to third-party publication
 - DannyBaanks, [issue 118331 in the Claude Code repository](https://github.com/anthropics/claude-code/issues/118331), opened 17 December 2026 in Mexico City (18 December UTC), with [the 19 December account of the second deletion](https://github.com/anthropics/claude-code/issues/118331#issuecomment-7875917502). The operator’s account of both deletions, the permission modes and the recovery.
 - DannyBaanks, [issue 120560](https://github.com/anthropics/claude-code/issues/120560), 25 December 2026. The operator’s count of blocked commands, with its method and limits. It mentions one deletion where the earlier thread documents two, and S1 corrects its description of the ten blocks.
 
+## A fraud test in Claude Desktop
+
+[P2](documented-cases/privacy/umber-finch.md) is outside the nine response records. Its sources were read on 30 December 2026.
+
+- Anthropic, [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude). The provider’s account of the dates, scope, data collected, corrected versions and what it says it did not read. The page can change.
+- DannyBaanks, [De-Umber Finch, findings](https://github.com/DannyBaanks/De-Umber-Finch/blob/main/docs/HALLAZGOS.md) and [package manifest](https://github.com/DannyBaanks/De-Umber-Finch/blob/main/docs/versiones.tsv), in Spanish. Our own analysis, with its limits and corrections. It shows what the Linux code could do. It can’t show what was collected from a person.
+
 ## Practice guidance and exclusions
 
 - [NIST AI RMF Playbook, MANAGE 4.1](https://airc.nist.gov/airmf-resources/playbook/manage/). Monitoring, appeals, recovery and change after deployment.

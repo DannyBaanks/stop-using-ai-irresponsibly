@@ -16,6 +16,14 @@ I want to keep the moment an answer stops working. Each objection below tests an
 
 [I gave them permission](research/i-gave-them-permission.md) · [What the reports support](documented-cases/autonomous-agents/my-monorepo.md)
 
+## What does the software on my computer know about me?
+
+**A question about both sides.** A company put a fraud check in an app I use, and I couldn’t read what it did. I published a tool to tell people whether it had run. My tool overstated what one file meant. Who checks the person who does the checking?
+
+**Objection.** A detailed notice can help the people committing fraud. How much can a company explain before the protection stops working, and who gets to decide that it’s enough?
+
+[A fraud check that people couldn’t read](documented-cases/privacy/umber-finch.md) · [Who does the safeguard protect?](research/who-does-the-safeguard-protect.md)
+
 ## Who owns reality when a warning goes unseen?
 
 **A question about evidence.** My log records a change of color. A colleague says she couldn’t tell that pressing the button would send a draft to the whole team. Which of us gets to decide whether I warned her?
