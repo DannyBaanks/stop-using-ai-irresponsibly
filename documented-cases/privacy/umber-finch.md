@@ -10,7 +10,7 @@ Anthropic [says it ran a fraud prevention test](https://support.claude.com/en/ar
 
 The same page makes an admission that matters more to me than any inference of mine. The code was "broader than the test required, and could have allowed for access to data that we did not collect." It also says the test led to confusion about what was being collected, and why.
 
-The file was called Umber Finch. [Our analysis](https://github.com/DannyBaanks/De-Umber-Finch/blob/main/docs/HALLAZGOS.md) (in Spanish) covers the Linux packages:
+The file was called Umber Finch. [Our analysis](https://github.com/DannyBaanks/De-Umber-Finch/blob/main/docs/FINDINGS.md) covers the Linux packages:
 
 - **Anyone with the packages can repeat this.** Of 15 official versions, six carry the module. All six were published between 15 and 24 December.
 - **The module was encrypted, and so was its answer.** The server supplied the key. The owner of the computer couldn’t read what the module did or what it reported. Other parts of the report were ordinary readable data.
@@ -41,7 +41,7 @@ We made two more mistakes. We listed what the statement left out without mention
 
 I was asking a company to tell people exactly what its software knows about them. Mine was telling them something it didn’t know.
 
-[The corrections are listed with the findings.](https://github.com/DannyBaanks/De-Umber-Finch/blob/main/docs/HALLAZGOS.md#errores-nuestros)
+[The corrections are listed with the findings.](https://github.com/DannyBaanks/De-Umber-Finch/blob/main/docs/FINDINGS.md#our-mistakes)
 
 > **No ahogarnos en nuestras propias creencias.**
 >
