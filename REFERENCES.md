@@ -39,7 +39,7 @@ Sources reviewed through 28 December 2026. Links lead to third-party publication
 [P2](documented-cases/privacy/umber-finch.md) is outside the nine response records. Its sources were read on 30 December 2026.
 
 - Anthropic, [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude). The provider’s account of the dates, scope, data collected, corrected versions and what it says it did not read. The page can change.
-- DannyBaanks, [De-Umber Finch, findings](https://github.com/DannyBaanks/De-Umber-Finch/blob/main/docs/HALLAZGOS.md) and [package manifest](https://github.com/DannyBaanks/De-Umber-Finch/blob/main/docs/versiones.tsv), in Spanish. Our own analysis, with its limits and corrections. It shows what the Linux code could do. It can’t show what was collected from a person.
+- DannyBaanks, [De-Umber Finch, findings](https://github.com/DannyBaanks/De-Umber-Finch/blob/main/docs/FINDINGS.md) and [package manifest](https://github.com/DannyBaanks/De-Umber-Finch/blob/main/docs/versiones.tsv) (column names in Spanish). Our own analysis, with its limits and corrections. It shows what the Linux code could do. It can’t show what was collected from a person.
 
 ## Practice guidance and exclusions
 
